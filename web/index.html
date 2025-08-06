@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Forest Cover Prediction</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Optional: Include CSS for better UI -->
+</head>
+<body>
+    <h1>🌿 AI Forest Cover Prediction</h1>
+    <p>Enter the values below and click "Predict".</p>
+
+    <!-- Input Fields -->
+    <label for="rainfall">Rainfall:</label>
+    <input type="number" id="rainfall" placeholder="Enter rainfall (mm)" required>
+    
+    <h3>Select Land Cover Types:</h3>
+    <label><input type="checkbox" id="landCover2"> Evergreen Broadleaf Forest</label><br>
+    <label><input type="checkbox" id="landCover8"> Woody Savannas</label><br>
+    <label><input type="checkbox" id="landCover9"> Savannas</label><br>
+    <label><input type="checkbox" id="landCover10"> Grasslands</label><br>
+    <label><input type="checkbox" id="landCover12"> Croplands</label><br>
+    <label><input type="checkbox" id="landCover13"> Urban and Built-up</label><br>
+    <label><input type="checkbox" id="landCover14"> Cropland/Natural Vegetation Mosaic</label><br>
+
+    <!-- Predict Button -->
+    <button id="predict-btn">Predict</button>
+
+    <!-- Prediction Result -->
+    <div id="prediction-result"></div>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
